@@ -1,0 +1,3153 @@
+<!DOCTYPE html>
+<html translate="no" lang="en" dir="ltr" class="notranslate light">
+<head>
+<meta name="google" content="notranslate">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arabic Bridge • العربية — For Tamil &amp; English Speakers</title>
+  <!-- Load Tailwind CSS -->
+  <style>/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: 'Inter',sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+    --color-amber-50: oklch(98.7% 0.022 95.277);
+    --color-amber-100: oklch(96.2% 0.059 95.617);
+    --color-amber-200: oklch(92.4% 0.12 95.746);
+    --color-amber-300: oklch(87.9% 0.169 91.605);
+    --color-amber-800: oklch(47.3% 0.137 46.201);
+    --color-amber-900: oklch(41.4% 0.112 45.904);
+    --color-amber-950: oklch(27.9% 0.077 45.635);
+    --color-emerald-50: oklch(97.9% 0.021 166.113);
+    --color-emerald-100: oklch(95% 0.052 163.051);
+    --color-emerald-200: oklch(90.5% 0.093 164.15);
+    --color-emerald-300: oklch(84.5% 0.143 164.978);
+    --color-emerald-400: oklch(76.5% 0.177 163.223);
+    --color-emerald-500: oklch(69.6% 0.17 162.48);
+    --color-emerald-600: oklch(59.6% 0.145 163.225);
+    --color-emerald-700: oklch(50.8% 0.118 165.612);
+    --color-emerald-800: oklch(43.2% 0.095 166.913);
+    --color-emerald-900: oklch(37.8% 0.077 168.94);
+    --color-emerald-950: oklch(26.2% 0.051 172.552);
+    --color-teal-50: oklch(98.4% 0.014 180.72);
+    --color-teal-100: oklch(95.3% 0.051 180.801);
+    --color-teal-200: oklch(91% 0.096 180.426);
+    --color-teal-300: oklch(85.5% 0.138 181.071);
+    --color-teal-600: oklch(60% 0.118 184.704);
+    --color-teal-700: oklch(51.1% 0.096 186.391);
+    --color-teal-800: oklch(43.7% 0.078 188.216);
+    --color-teal-900: oklch(38.6% 0.063 188.416);
+    --color-teal-950: oklch(27.7% 0.046 192.524);
+    --color-cyan-700: oklch(52% 0.105 223.128);
+    --color-rose-50: oklch(96.9% 0.015 12.422);
+    --color-rose-400: oklch(71.2% 0.194 13.428);
+    --color-rose-950: oklch(27.1% 0.105 12.094);
+    --color-slate-50: oklch(98.4% 0.003 247.858);
+    --color-slate-100: oklch(96.8% 0.007 247.896);
+    --color-slate-200: oklch(92.9% 0.013 255.508);
+    --color-slate-300: oklch(86.9% 0.022 252.894);
+    --color-slate-400: oklch(70.4% 0.04 256.788);
+    --color-slate-500: oklch(55.4% 0.046 257.417);
+    --color-slate-600: oklch(44.6% 0.043 257.281);
+    --color-slate-700: oklch(37.2% 0.044 257.287);
+    --color-slate-800: oklch(27.9% 0.041 260.031);
+    --color-slate-900: oklch(20.8% 0.042 265.755);
+    --color-slate-950: oklch(12.9% 0.042 264.695);
+    --color-gray-200: oklch(92.8% 0.006 264.531);
+    --color-black: #000;
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-sm: 24rem;
+    --container-md: 28rem;
+    --container-xl: 36rem;
+    --container-2xl: 42rem;
+    --container-6xl: 72rem;
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --tracking-tight: -0.025em;
+    --tracking-wide: 0.025em;
+    --tracking-wider: 0.05em;
+    --tracking-widest: 0.1em;
+    --leading-snug: 1.375;
+    --leading-relaxed: 1.625;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
+    --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+    --blur-sm: 8px;
+    --blur-md: 12px;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden="until-found"])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
+  .absolute {
+    position: absolute;
+  }
+  .fixed {
+    position: fixed;
+  }
+  .relative {
+    position: relative;
+  }
+  .sticky {
+    position: sticky;
+  }
+  .inset-0 {
+    inset: 0px;
+  }
+  .top-0 {
+    top: 0px;
+  }
+  .bottom-5 {
+    bottom: calc(var(--spacing) * 5);
+  }
+  .left-1\/2 {
+    left: calc(1 / 2 * 100%);
+  }
+  .z-30 {
+    z-index: 30;
+  }
+  .z-50 {
+    z-index: 50;
+  }
+  .m-auto {
+    margin: auto;
+  }
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .mt-1\.5 {
+    margin-top: calc(var(--spacing) * 1.5);
+  }
+  .mt-10 {
+    margin-top: calc(var(--spacing) * 10);
+  }
+  .ml-1 {
+    margin-left: var(--spacing);
+  }
+  .flex {
+    display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
+  }
+  .inline-block {
+    display: inline-block;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .h-2\.5 {
+    height: calc(var(--spacing) * 2.5);
+  }
+  .h-10 {
+    height: calc(var(--spacing) * 10);
+  }
+  .h-16 {
+    height: calc(var(--spacing) * 16);
+  }
+  .h-72 {
+    height: calc(var(--spacing) * 72);
+  }
+  .h-full {
+    height: 100%;
+  }
+  .min-h-screen {
+    min-height: 100vh;
+  }
+  .w-10 {
+    width: calc(var(--spacing) * 10);
+  }
+  .w-16 {
+    width: calc(var(--spacing) * 16);
+  }
+  .w-\[90\%\] {
+    width: 90%;
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-2xl {
+    max-width: var(--container-2xl);
+  }
+  .max-w-6xl {
+    max-width: var(--container-6xl);
+  }
+  .max-w-md {
+    max-width: var(--container-md);
+  }
+  .max-w-sm {
+    max-width: var(--container-sm);
+  }
+  .max-w-xl {
+    max-width: var(--container-xl);
+  }
+  .min-w-0 {
+    min-width: 0px;
+  }
+  .min-w-\[240px\] {
+    min-width: 240px;
+  }
+  .flex-1 {
+    flex: 1;
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
+  .-translate-x-1\/2 {
+    --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .rotate-y-180 {
+    --tw-rotate-y: rotateY(180deg);
+    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .transform {
+    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .justify-end {
+    justify-content: flex-end;
+  }
+  .gap-1 {
+    gap: var(--spacing);
+  }
+  .gap-1\.5 {
+    gap: calc(var(--spacing) * 1.5);
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
+  .gap-5 {
+    gap: calc(var(--spacing) * 5);
+  }
+  :where(.space-y-0\.5 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 0.5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 0.5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-1 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(var(--spacing) * var(--tw-space-y-reverse));
+    margin-block-end: calc(var(--spacing) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-2 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-3 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-4 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-5 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  .truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .overflow-hidden {
+    overflow: hidden;
+  }
+  .overflow-x-auto {
+    overflow-x: auto;
+  }
+  .rounded {
+    border-radius: 0.25rem;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-2 {
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+  }
+  .border-t {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 1px;
+  }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-amber-200 {
+    border-color: var(--color-amber-200);
+  }
+  .border-amber-200\/70 {
+    border-color: color-mix(in srgb, oklch(92.4% 0.12 95.746) 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-amber-200) 70%, transparent);
+    }
+  }
+  .border-amber-300 {
+    border-color: var(--color-amber-300);
+  }
+  .border-emerald-100 {
+    border-color: var(--color-emerald-100);
+  }
+  .border-emerald-200 {
+    border-color: var(--color-emerald-200);
+  }
+  .border-emerald-300 {
+    border-color: var(--color-emerald-300);
+  }
+  .border-emerald-400 {
+    border-color: var(--color-emerald-400);
+  }
+  .border-emerald-500 {
+    border-color: var(--color-emerald-500);
+  }
+  .border-emerald-600 {
+    border-color: var(--color-emerald-600);
+  }
+  .border-rose-400 {
+    border-color: var(--color-rose-400);
+  }
+  .border-slate-100 {
+    border-color: var(--color-slate-100);
+  }
+  .border-slate-200 {
+    border-color: var(--color-slate-200);
+  }
+  .border-teal-200 {
+    border-color: var(--color-teal-200);
+  }
+  .border-white\/20 {
+    border-color: color-mix(in srgb, #fff 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 20%, transparent);
+    }
+  }
+  .bg-amber-50 {
+    background-color: var(--color-amber-50);
+  }
+  .bg-amber-50\/70 {
+    background-color: color-mix(in srgb, oklch(98.7% 0.022 95.277) 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-50) 70%, transparent);
+    }
+  }
+  .bg-amber-100 {
+    background-color: var(--color-amber-100);
+  }
+  .bg-amber-300 {
+    background-color: var(--color-amber-300);
+  }
+  .bg-black\/20 {
+    background-color: color-mix(in srgb, #000 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-black) 20%, transparent);
+    }
+  }
+  .bg-emerald-50 {
+    background-color: var(--color-emerald-50);
+  }
+  .bg-emerald-50\/80 {
+    background-color: color-mix(in srgb, oklch(97.9% 0.021 166.113) 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-emerald-50) 80%, transparent);
+    }
+  }
+  .bg-emerald-100 {
+    background-color: var(--color-emerald-100);
+  }
+  .bg-emerald-600 {
+    background-color: var(--color-emerald-600);
+  }
+  .bg-emerald-700 {
+    background-color: var(--color-emerald-700);
+  }
+  .bg-rose-50 {
+    background-color: var(--color-rose-50);
+  }
+  .bg-slate-50 {
+    background-color: var(--color-slate-50);
+  }
+  .bg-slate-100 {
+    background-color: var(--color-slate-100);
+  }
+  .bg-slate-900 {
+    background-color: var(--color-slate-900);
+  }
+  .bg-teal-50 {
+    background-color: var(--color-teal-50);
+  }
+  .bg-teal-100 {
+    background-color: var(--color-teal-100);
+  }
+  .bg-teal-600 {
+    background-color: var(--color-teal-600);
+  }
+  .bg-white {
+    background-color: var(--color-white);
+  }
+  .bg-white\/15 {
+    background-color: color-mix(in srgb, #fff 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 15%, transparent);
+    }
+  }
+  .bg-white\/90 {
+    background-color: color-mix(in srgb, #fff 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 90%, transparent);
+    }
+  }
+  .bg-gradient-to-br {
+    --tw-gradient-position: to bottom right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .from-emerald-50 {
+    --tw-gradient-from: var(--color-emerald-50);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-emerald-500 {
+    --tw-gradient-from: var(--color-emerald-500);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-emerald-600 {
+    --tw-gradient-from: var(--color-emerald-600);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .via-teal-600 {
+    --tw-gradient-via: var(--color-teal-600);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .to-cyan-700 {
+    --tw-gradient-to: var(--color-cyan-700);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-teal-50 {
+    --tw-gradient-to: var(--color-teal-50);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-teal-700 {
+    --tw-gradient-to: var(--color-teal-700);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .p-2\.5 {
+    padding: calc(var(--spacing) * 2.5);
+  }
+  .p-3 {
+    padding: calc(var(--spacing) * 3);
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .p-6 {
+    padding: calc(var(--spacing) * 6);
+  }
+  .px-2\.5 {
+    padding-inline: calc(var(--spacing) * 2.5);
+  }
+  .px-3 {
+    padding-inline: calc(var(--spacing) * 3);
+  }
+  .px-3\.5 {
+    padding-inline: calc(var(--spacing) * 3.5);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .py-0\.5 {
+    padding-block: calc(var(--spacing) * 0.5);
+  }
+  .py-1 {
+    padding-block: var(--spacing);
+  }
+  .py-1\.5 {
+    padding-block: calc(var(--spacing) * 1.5);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  .py-2\.5 {
+    padding-block: calc(var(--spacing) * 2.5);
+  }
+  .py-3 {
+    padding-block: calc(var(--spacing) * 3);
+  }
+  .py-3\.5 {
+    padding-block: calc(var(--spacing) * 3.5);
+  }
+  .py-4 {
+    padding-block: calc(var(--spacing) * 4);
+  }
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
+  }
+  .py-6 {
+    padding-block: calc(var(--spacing) * 6);
+  }
+  .py-8 {
+    padding-block: calc(var(--spacing) * 8);
+  }
+  .pt-0\.5 {
+    padding-top: calc(var(--spacing) * 0.5);
+  }
+  .pt-1 {
+    padding-top: var(--spacing);
+  }
+  .pt-3 {
+    padding-top: calc(var(--spacing) * 3);
+  }
+  .pb-1 {
+    padding-bottom: var(--spacing);
+  }
+  .pb-4 {
+    padding-bottom: calc(var(--spacing) * 4);
+  }
+  .text-center {
+    text-align: center;
+  }
+  .text-left {
+    text-align: left;
+  }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-4xl {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+  .text-lg {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .text-xs {
+    font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+  }
+  .text-\[11px\] {
+    font-size: 11px;
+  }
+  .leading-none {
+    --tw-leading: 1;
+    line-height: 1;
+  }
+  .leading-relaxed {
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
+  }
+  .leading-snug {
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-extrabold {
+    --tw-font-weight: var(--font-weight-extrabold);
+    font-weight: var(--font-weight-extrabold);
+  }
+  .font-medium {
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .tracking-tight {
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+  }
+  .tracking-wide {
+    --tw-tracking: var(--tracking-wide);
+    letter-spacing: var(--tracking-wide);
+  }
+  .tracking-wider {
+    --tw-tracking: var(--tracking-wider);
+    letter-spacing: var(--tracking-wider);
+  }
+  .tracking-widest {
+    --tw-tracking: var(--tracking-widest);
+    letter-spacing: var(--tracking-widest);
+  }
+  .whitespace-nowrap {
+    white-space: nowrap;
+  }
+  .text-amber-200 {
+    color: var(--color-amber-200);
+  }
+  .text-amber-800 {
+    color: var(--color-amber-800);
+  }
+  .text-amber-950 {
+    color: var(--color-amber-950);
+  }
+  .text-emerald-50 {
+    color: var(--color-emerald-50);
+  }
+  .text-emerald-50\/95 {
+    color: color-mix(in srgb, oklch(97.9% 0.021 166.113) 95%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-emerald-50) 95%, transparent);
+    }
+  }
+  .text-emerald-600 {
+    color: var(--color-emerald-600);
+  }
+  .text-emerald-700 {
+    color: var(--color-emerald-700);
+  }
+  .text-emerald-700\/80 {
+    color: color-mix(in srgb, oklch(50.8% 0.118 165.612) 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-emerald-700) 80%, transparent);
+    }
+  }
+  .text-emerald-800 {
+    color: var(--color-emerald-800);
+  }
+  .text-emerald-900 {
+    color: var(--color-emerald-900);
+  }
+  .text-slate-400 {
+    color: var(--color-slate-400);
+  }
+  .text-slate-500 {
+    color: var(--color-slate-500);
+  }
+  .text-slate-600 {
+    color: var(--color-slate-600);
+  }
+  .text-slate-700 {
+    color: var(--color-slate-700);
+  }
+  .text-slate-800 {
+    color: var(--color-slate-800);
+  }
+  .text-slate-900 {
+    color: var(--color-slate-900);
+  }
+  .text-teal-700 {
+    color: var(--color-teal-700);
+  }
+  .text-teal-800 {
+    color: var(--color-teal-800);
+  }
+  .text-teal-900 {
+    color: var(--color-teal-900);
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .uppercase {
+    text-transform: uppercase;
+  }
+  .italic {
+    font-style: italic;
+  }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .opacity-0 {
+    opacity: 0%;
+  }
+  .opacity-80 {
+    opacity: 80%;
+  }
+  .opacity-85 {
+    opacity: 85%;
+  }
+  .opacity-100 {
+    opacity: 100%;
+  }
+  .shadow-md {
+    --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-sm {
+    --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-xl {
+    --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .ring-1 {
+    --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .ring-emerald-200 {
+    --tw-ring-color: var(--color-emerald-200);
+  }
+  .filter {
+    filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+  }
+  .backdrop-blur-md {
+    --tw-backdrop-blur: blur(var(--blur-md));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .backdrop-blur-sm {
+    --tw-backdrop-blur: blur(var(--blur-sm));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-colors {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-300 {
+    --tw-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  .duration-500 {
+    --tw-duration: 500ms;
+    transition-duration: 500ms;
+  }
+  .ease-in-out {
+    --tw-ease: var(--ease-in-out);
+    transition-timing-function: var(--ease-in-out);
+  }
+  .select-none {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .selection\:bg-emerald-200 ::selection {
+    background-color: var(--color-emerald-200);
+  }
+  .selection\:bg-emerald-200::selection {
+    background-color: var(--color-emerald-200);
+  }
+  .selection\:text-emerald-950 ::selection {
+    color: var(--color-emerald-950);
+  }
+  .selection\:text-emerald-950::selection {
+    color: var(--color-emerald-950);
+  }
+  .backdrop\:bg-black\/60::backdrop {
+    background-color: color-mix(in srgb, #000 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-black) 60%, transparent);
+    }
+  }
+  @media (hover: hover) {
+    .hover\:border-emerald-400:hover {
+      border-color: var(--color-emerald-400);
+    }
+    .hover\:border-slate-300:hover {
+      border-color: var(--color-slate-300);
+    }
+    .hover\:bg-emerald-50\/50:hover {
+      background-color: color-mix(in srgb, oklch(97.9% 0.021 166.113) 50%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-emerald-50\/50:hover {
+        background-color: color-mix(in oklab, var(--color-emerald-50) 50%, transparent);
+      }
+    }
+    .hover\:bg-emerald-700:hover {
+      background-color: var(--color-emerald-700);
+    }
+    .hover\:bg-slate-50:hover {
+      background-color: var(--color-slate-50);
+    }
+    .hover\:bg-slate-100:hover {
+      background-color: var(--color-slate-100);
+    }
+    .hover\:bg-slate-200:hover {
+      background-color: var(--color-slate-200);
+    }
+    .hover\:bg-teal-100:hover {
+      background-color: var(--color-teal-100);
+    }
+    .hover\:bg-teal-200:hover {
+      background-color: var(--color-teal-200);
+    }
+    .hover\:text-emerald-600:hover {
+      color: var(--color-emerald-600);
+    }
+    .hover\:text-white:hover {
+      color: var(--color-white);
+    }
+    .hover\:opacity-100:hover {
+      opacity: 100%;
+    }
+  }
+  .focus\:ring-2:focus {
+    --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .focus\:ring-emerald-500:focus {
+    --tw-ring-color: var(--color-emerald-500);
+  }
+  .focus\:outline-none:focus {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
+  .disabled\:cursor-not-allowed:disabled {
+    cursor: not-allowed;
+  }
+  .disabled\:bg-slate-300:disabled {
+    background-color: var(--color-slate-300);
+  }
+  @media (width >= 40rem) {
+    .sm\:inline {
+      display: inline;
+    }
+    .sm\:h-11 {
+      height: calc(var(--spacing) * 11);
+    }
+    .sm\:h-80 {
+      height: calc(var(--spacing) * 80);
+    }
+    .sm\:w-11 {
+      width: calc(var(--spacing) * 11);
+    }
+    .sm\:min-w-\[280px\] {
+      min-width: 280px;
+    }
+    .sm\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .sm\:flex-row {
+      flex-direction: row;
+    }
+    .sm\:items-center {
+      align-items: center;
+    }
+    .sm\:justify-between {
+      justify-content: space-between;
+    }
+    .sm\:gap-5 {
+      gap: calc(var(--spacing) * 5);
+    }
+    :where(.sm\:space-y-6 > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
+    }
+    .sm\:p-5 {
+      padding: calc(var(--spacing) * 5);
+    }
+    .sm\:p-6 {
+      padding: calc(var(--spacing) * 6);
+    }
+    .sm\:p-7 {
+      padding: calc(var(--spacing) * 7);
+    }
+    .sm\:px-6 {
+      padding-inline: calc(var(--spacing) * 6);
+    }
+    .sm\:py-7 {
+      padding-block: calc(var(--spacing) * 7);
+    }
+    .sm\:text-2xl {
+      font-size: var(--text-2xl);
+      line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+    .sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    .sm\:text-4xl {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+    .sm\:text-5xl {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+    .sm\:text-base {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+    .sm\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+    .sm\:text-sm {
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+    .sm\:text-xl {
+      font-size: var(--text-xl);
+      line-height: var(--tw-leading, var(--text-xl--line-height));
+    }
+    .sm\:text-xs {
+      font-size: var(--text-xs);
+      line-height: var(--tw-leading, var(--text-xs--line-height));
+    }
+  }
+  @media (width >= 48rem) {
+    .md\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (width >= 64rem) {
+    .lg\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .lg\:flex-row {
+      flex-direction: row;
+    }
+    .lg\:items-center {
+      align-items: center;
+    }
+    .lg\:justify-between {
+      justify-content: space-between;
+    }
+  }
+  .dark\:border-amber-800:where(.dark, .dark *) {
+    border-color: var(--color-amber-800);
+  }
+  .dark\:border-amber-800\/70:where(.dark, .dark *) {
+    border-color: color-mix(in srgb, oklch(47.3% 0.137 46.201) 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-amber-800) 70%, transparent);
+    }
+  }
+  .dark\:border-amber-900\/50:where(.dark, .dark *) {
+    border-color: color-mix(in srgb, oklch(41.4% 0.112 45.904) 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-amber-900) 50%, transparent);
+    }
+  }
+  .dark\:border-emerald-700:where(.dark, .dark *) {
+    border-color: var(--color-emerald-700);
+  }
+  .dark\:border-emerald-800:where(.dark, .dark *) {
+    border-color: var(--color-emerald-800);
+  }
+  .dark\:border-emerald-800\/70:where(.dark, .dark *) {
+    border-color: color-mix(in srgb, oklch(43.2% 0.095 166.913) 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-emerald-800) 70%, transparent);
+    }
+  }
+  .dark\:border-emerald-900\/60:where(.dark, .dark *) {
+    border-color: color-mix(in srgb, oklch(37.8% 0.077 168.94) 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-emerald-900) 60%, transparent);
+    }
+  }
+  .dark\:border-slate-600:where(.dark, .dark *) {
+    border-color: var(--color-slate-600);
+  }
+  .dark\:border-slate-700:where(.dark, .dark *) {
+    border-color: var(--color-slate-700);
+  }
+  .dark\:border-slate-800:where(.dark, .dark *) {
+    border-color: var(--color-slate-800);
+  }
+  .dark\:border-teal-800:where(.dark, .dark *) {
+    border-color: var(--color-teal-800);
+  }
+  .dark\:bg-amber-900\/40:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(41.4% 0.112 45.904) 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-900) 40%, transparent);
+    }
+  }
+  .dark\:bg-amber-950\/30:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(27.9% 0.077 45.635) 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-950) 30%, transparent);
+    }
+  }
+  .dark\:bg-amber-950\/40:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(27.9% 0.077 45.635) 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-950) 40%, transparent);
+    }
+  }
+  .dark\:bg-amber-950\/50:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(27.9% 0.077 45.635) 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-950) 50%, transparent);
+    }
+  }
+  .dark\:bg-amber-950\/60:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(27.9% 0.077 45.635) 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-amber-950) 60%, transparent);
+    }
+  }
+  .dark\:bg-emerald-900\/60:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(37.8% 0.077 168.94) 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-emerald-900) 60%, transparent);
+    }
+  }
+  .dark\:bg-emerald-950\/50:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(26.2% 0.051 172.552) 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-emerald-950) 50%, transparent);
+    }
+  }
+  .dark\:bg-emerald-950\/60:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(26.2% 0.051 172.552) 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-emerald-950) 60%, transparent);
+    }
+  }
+  .dark\:bg-rose-950\/40:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(27.1% 0.105 12.094) 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-rose-950) 40%, transparent);
+    }
+  }
+  .dark\:bg-slate-800:where(.dark, .dark *) {
+    background-color: var(--color-slate-800);
+  }
+  .dark\:bg-slate-800\/70:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(27.9% 0.041 260.031) 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-slate-800) 70%, transparent);
+    }
+  }
+  .dark\:bg-slate-800\/80:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(27.9% 0.041 260.031) 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-slate-800) 80%, transparent);
+    }
+  }
+  .dark\:bg-slate-900:where(.dark, .dark *) {
+    background-color: var(--color-slate-900);
+  }
+  .dark\:bg-slate-900\/90:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(20.8% 0.042 265.755) 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-slate-900) 90%, transparent);
+    }
+  }
+  .dark\:bg-slate-950:where(.dark, .dark *) {
+    background-color: var(--color-slate-950);
+  }
+  .dark\:bg-teal-900\/60:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(38.6% 0.063 188.416) 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-teal-900) 60%, transparent);
+    }
+  }
+  .dark\:bg-teal-950\/60:where(.dark, .dark *) {
+    background-color: color-mix(in srgb, oklch(27.7% 0.046 192.524) 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-teal-950) 60%, transparent);
+    }
+  }
+  .dark\:bg-white:where(.dark, .dark *) {
+    background-color: var(--color-white);
+  }
+  .dark\:from-emerald-700:where(.dark, .dark *) {
+    --tw-gradient-from: var(--color-emerald-700);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .dark\:from-slate-800:where(.dark, .dark *) {
+    --tw-gradient-from: var(--color-slate-800);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .dark\:via-teal-800:where(.dark, .dark *) {
+    --tw-gradient-via: var(--color-teal-800);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .dark\:to-emerald-950\/60:where(.dark, .dark *) {
+    --tw-gradient-to: color-mix(in srgb, oklch(26.2% 0.051 172.552) 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-gradient-to: color-mix(in oklab, var(--color-emerald-950) 60%, transparent);
+    }
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .dark\:to-slate-900:where(.dark, .dark *) {
+    --tw-gradient-to: var(--color-slate-900);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .dark\:text-amber-100:where(.dark, .dark *) {
+    color: var(--color-amber-100);
+  }
+  .dark\:text-amber-200:where(.dark, .dark *) {
+    color: var(--color-amber-200);
+  }
+  .dark\:text-amber-300:where(.dark, .dark *) {
+    color: var(--color-amber-300);
+  }
+  .dark\:text-emerald-200:where(.dark, .dark *) {
+    color: var(--color-emerald-200);
+  }
+  .dark\:text-emerald-300:where(.dark, .dark *) {
+    color: var(--color-emerald-300);
+  }
+  .dark\:text-emerald-300\/80:where(.dark, .dark *) {
+    color: color-mix(in srgb, oklch(84.5% 0.143 164.978) 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-emerald-300) 80%, transparent);
+    }
+  }
+  .dark\:text-emerald-400:where(.dark, .dark *) {
+    color: var(--color-emerald-400);
+  }
+  .dark\:text-slate-100:where(.dark, .dark *) {
+    color: var(--color-slate-100);
+  }
+  .dark\:text-slate-200:where(.dark, .dark *) {
+    color: var(--color-slate-200);
+  }
+  .dark\:text-slate-300:where(.dark, .dark *) {
+    color: var(--color-slate-300);
+  }
+  .dark\:text-slate-400:where(.dark, .dark *) {
+    color: var(--color-slate-400);
+  }
+  .dark\:text-slate-500:where(.dark, .dark *) {
+    color: var(--color-slate-500);
+  }
+  .dark\:text-slate-900:where(.dark, .dark *) {
+    color: var(--color-slate-900);
+  }
+  .dark\:text-teal-200:where(.dark, .dark *) {
+    color: var(--color-teal-200);
+  }
+  .dark\:text-teal-300:where(.dark, .dark *) {
+    color: var(--color-teal-300);
+  }
+  .dark\:text-white:where(.dark, .dark *) {
+    color: var(--color-white);
+  }
+  .dark\:ring-emerald-900:where(.dark, .dark *) {
+    --tw-ring-color: var(--color-emerald-900);
+  }
+  @media (hover: hover) {
+    .dark\:hover\:border-slate-700:where(.dark, .dark *):hover {
+      border-color: var(--color-slate-700);
+    }
+    .dark\:hover\:bg-emerald-950\/30:where(.dark, .dark *):hover {
+      background-color: color-mix(in srgb, oklch(26.2% 0.051 172.552) 30%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .dark\:hover\:bg-emerald-950\/30:where(.dark, .dark *):hover {
+        background-color: color-mix(in oklab, var(--color-emerald-950) 30%, transparent);
+      }
+    }
+    .dark\:hover\:bg-slate-700:where(.dark, .dark *):hover {
+      background-color: var(--color-slate-700);
+    }
+    .dark\:hover\:bg-slate-800:where(.dark, .dark *):hover {
+      background-color: var(--color-slate-800);
+    }
+    .dark\:hover\:bg-teal-800:where(.dark, .dark *):hover {
+      background-color: var(--color-teal-800);
+    }
+    .dark\:hover\:bg-teal-900\/70:where(.dark, .dark *):hover {
+      background-color: color-mix(in srgb, oklch(38.6% 0.063 188.416) 70%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .dark\:hover\:bg-teal-900\/70:where(.dark, .dark *):hover {
+        background-color: color-mix(in oklab, var(--color-teal-900) 70%, transparent);
+      }
+    }
+    .dark\:hover\:text-emerald-400:where(.dark, .dark *):hover {
+      color: var(--color-emerald-400);
+    }
+  }
+  .dark\:disabled\:bg-slate-700:where(.dark, .dark *):disabled {
+    background-color: var(--color-slate-700);
+  }
+}
+@layer base {
+  *,::before,::after {
+    border-color: var(--color-gray-200,#e5e7eb);
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ease {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+      --tw-duration: initial;
+      --tw-ease: initial;
+    }
+  }
+}
+</style>
+  <!-- Google Fonts: Inter, Noto Sans Arabic, Noto Sans Tamil -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'"
+  />
+  
+  <style>
+    /* Typography helpers */
+    .arabic-text {
+      font-family: 'Noto Sans Arabic', sans-serif;
+      direction: rtl;
+    }
+    .tamil-text {
+      font-family: 'Noto Sans Tamil', sans-serif;
+    }
+
+    /* Hide scrollbar on horizontal tab strip while keeping scrollability */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Subtle pulse for active audio playback */
+    @keyframes soundPulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.06); opacity: 0.85; }
+    }
+    .speaking-pulse {
+      animation: soundPulse 0.85s infinite ease-in-out;
+    }
+
+    /* 3D Flip Flashcard Styles */
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .transform-style-3d {
+      transform-style: preserve-3d;
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+    .flashcard-inner {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .flashcard-flipped .flashcard-inner {
+      transform: rotateY(180deg);
+    }
+
+    /* Confetti canvas overlay */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 60;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-300 selection:bg-emerald-200 selection:text-emerald-950">
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Toast Notification (replaces alert/confirm) -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-sm font-semibold shadow-xl opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2"
+  >
+    <span id="toast-icon">✓</span>
+    <span id="toast-text">Copied!</span>
+  </div>
+
+  <!-- Top Sticky Header -->
+  <header class="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-700 text-white flex items-center justify-center shadow-sm shrink-0">
+          <span class="arabic-text text-xl sm:text-2xl font-bold leading-none">ع</span>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 dark:text-white truncate">
+              Arabic Bridge
+            </h1>
+            <span class="arabic-text text-sm sm:text-base font-bold text-emerald-700 dark:text-emerald-400">
+              العربية
+            </span>
+          </div>
+          <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">
+            Everyday Arabic for <span class="font-semibold text-slate-700 dark:text-slate-300">Tamil &amp; English</span> speakers
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Controls: XP Badge & Theme Toggle -->
+      <div class="flex items-center gap-2 shrink-0">
+        <div
+          title="Your learning experience points"
+          class="flex items-center gap-1.5 bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/70 px-3 py-1.5 rounded-2xl text-xs sm:text-sm font-bold"
+        >
+          <span>⭐</span>
+          <span id="header-xp">0</span>
+          <span class="hidden sm:inline font-semibold opacity-80">XP</span>
+        </div>
+
+        <button
+          id="theme-toggle-btn"
+          type="button"
+          aria-label="Toggle dark and light mode"
+          class="p-2.5 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+        >
+          <span id="theme-icon" class="text-base leading-none">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-5 sm:space-y-6">
+    <!-- Hero / Progress Dashboard Card -->
+    <section class="bg-gradient-to-br from-emerald-600 via-teal-600 to-cyan-700 dark:from-emerald-700 dark:via-teal-800 dark:to-slate-900 text-white rounded-3xl p-5 sm:p-6 shadow-md">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+        <div class="space-y-2 max-w-2xl">
+          <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-semibold">
+            <span>🎧 Normal &amp; Slow Audio</span>
+            <span>•</span>
+            <span class="tamil-text">தமிழ் + English</span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-extrabold leading-snug">
+            Learn Everyday Arabic Step by Step — <span class="arabic-text font-bold">تعلمي العربية بسهولة</span>
+          </h2>
+          <p class="text-xs sm:text-sm text-emerald-50/95 leading-relaxed">
+            Explore five structured lessons with clear pronunciation, Tamil and English meanings, 3D flip flashcards, and an interactive quiz.
+          </p>
+        </div>
+
+        <!-- Progress Stats Card -->
+        <div class="bg-white/15 backdrop-blur-md border border-white/20 rounded-2xl p-4 min-w-[240px] sm:min-w-[280px] space-y-3">
+          <div class="flex items-center justify-between text-xs font-semibold">
+            <span>Overall Progress</span>
+            <span id="progress-label">0 / 0 phrases</span>
+          </div>
+          <div class="w-full h-2.5 bg-black/20 rounded-full overflow-hidden">
+            <div
+              id="progress-bar"
+              class="h-full bg-amber-300 rounded-full transition-all duration-500"
+              style="width: 0%"
+            ></div>
+          </div>
+          <div class="flex items-center justify-between text-xs text-emerald-50 pt-0.5">
+            <span>Lessons completed: <strong id="completed-lessons-count">0/5</strong></span>
+            <button
+              id="reset-progress-btn"
+              type="button"
+              class="underline hover:text-white opacity-85 hover:opacity-100 cursor-pointer"
+            >
+              Reset
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Primary Navigation: 5 Lessons + Flashcards + Quiz -->
+    <nav aria-label="Lessons and Practice Modes" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+      <button type="button" data-view="lesson1" class="nav-pill px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer">
+        1. Greetings <span class="arabic-text ml-1 opacity-80">التحيات</span>
+      </button>
+      <button type="button" data-view="lesson2" class="nav-pill px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer">
+        2. Everyday Sentences <span class="arabic-text ml-1 opacity-80">جمل يومية</span>
+      </button>
+      <button type="button" data-view="lesson3" class="nav-pill px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer">
+        3. Numbers 1–10 <span class="arabic-text ml-1 opacity-80">الأرقام</span>
+      </button>
+      <button type="button" data-view="lesson4" class="nav-pill px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer">
+        4. Questions &amp; Directions <span class="arabic-text ml-1 opacity-80">الاتجاهات</span>
+      </button>
+      <button type="button" data-view="lesson5" class="nav-pill px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer">
+        5. Daily Expressions <span class="arabic-text ml-1 opacity-80">تعبيرات يومية</span>
+      </button>
+      <button type="button" data-view="flashcards" class="nav-pill px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer">
+        🃏 Flashcards <span class="arabic-text ml-1 opacity-80">بطاقات</span>
+      </button>
+      <button type="button" data-view="quiz" class="nav-pill px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer">
+        ✨ Quiz <span class="arabic-text ml-1 opacity-80">اختبار</span>
+      </button>
+    </nav>
+
+    <!-- LESSON VIEW -->
+    <section id="lesson-view" class="space-y-5">
+      <!-- Lesson Header & Display Toggles -->
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 shadow-sm">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h3 id="lesson-title-en" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white"></h3>
+            <span id="lesson-title-ar" class="arabic-text text-base sm:text-lg font-bold text-emerald-600 dark:text-emerald-400"></span>
+            <span id="lesson-complete-badge" class="hidden text-xs font-bold bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 px-2.5 py-0.5 rounded-full">
+              Completed ✓
+            </span>
+          </div>
+          <p id="lesson-desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-400"></p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <label class="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded-xl cursor-pointer select-none">
+            <input id="toggle-translit" type="checkbox" checked class="rounded text-emerald-600 focus:ring-emerald-500" />
+            <span>Transliteration</span>
+          </label>
+          <label class="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded-xl cursor-pointer select-none">
+            <input id="toggle-tamil" type="checkbox" checked class="rounded text-emerald-600 focus:ring-emerald-500" />
+            <span class="tamil-text">தமிழ்</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+    </section>
+
+    <!-- FLASHCARDS VIEW (3D Flip) -->
+    <section id="flashcards-view" class="hidden max-w-xl mx-auto w-full space-y-5">
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">
+            3D Flip Flashcards <span class="arabic-text text-emerald-600 dark:text-emerald-400 ml-1">بطاقات المراجعة</span>
+          </h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Tap the card to flip between Arabic and its meaning.</p>
+        </div>
+        <select
+          id="flashcard-filter"
+          aria-label="Filter flashcards by lesson"
+          class="bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 text-xs sm:text-sm font-semibold px-3 py-2 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500"
+        >
+          <option value="all">All Lessons</option>
+          <option value="lesson1">Lesson 1: Greetings</option>
+          <option value="lesson2">Lesson 2: Everyday Sentences</option>
+          <option value="lesson3">Lesson 3: Numbers 1–10</option>
+          <option value="lesson4">Lesson 4: Directions</option>
+          <option value="lesson5">Lesson 5: Daily Expressions</option>
+        </select>
+      </div>
+
+      <!-- 3D Card Area -->
+      <div class="perspective-1000 w-full">
+        <div
+          id="flashcard-el"
+          role="button"
+          tabindex="0"
+          aria-label="Flip flashcard"
+          class="relative w-full h-72 sm:h-80 cursor-pointer select-none"
+        >
+          <div class="flashcard-inner transform-style-3d relative w-full h-full">
+            <!-- Front Face (Arabic) -->
+            <div class="backface-hidden absolute inset-0 bg-white dark:bg-slate-900 border-2 border-emerald-200 dark:border-emerald-800/70 rounded-3xl shadow-md p-6 flex flex-col items-center justify-between text-center">
+              <div class="w-full flex items-center justify-between text-xs font-semibold text-slate-400 dark:text-slate-500">
+                <span id="fc-lesson-tag">Lesson</span>
+                <span id="fc-counter">1 / 1</span>
+              </div>
+
+              <div class="space-y-3">
+                <div id="fc-arabic" class="arabic-text text-4xl sm:text-5xl font-bold text-slate-900 dark:text-white leading-relaxed"></div>
+                <div id="fc-translit" class="text-sm sm:text-base font-semibold text-emerald-700 dark:text-emerald-400"></div>
+              </div>
+
+              <div class="text-xs font-medium text-slate-400 dark:text-slate-500">
+                Tap card to reveal meaning ↻
+              </div>
+            </div>
+
+            <!-- Back Face (English + Tamil) -->
+            <div class="backface-hidden rotate-y-180 absolute inset-0 bg-gradient-to-br from-emerald-50 to-teal-50 dark:from-slate-800 dark:to-emerald-950/60 border-2 border-emerald-400 dark:border-emerald-700 rounded-3xl shadow-md p-6 flex flex-col items-center justify-between text-center">
+              <div class="w-full flex items-center justify-between text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                <span>Meaning</span>
+                <span class="arabic-text" id="fc-back-arabic"></span>
+              </div>
+
+              <div class="space-y-3">
+                <div id="fc-english" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white"></div>
+                <div id="fc-tamil" class="tamil-text text-lg sm:text-xl font-semibold text-teal-800 dark:text-teal-300"></div>
+                <p id="fc-note" class="text-xs text-slate-600 dark:text-slate-300 max-w-sm mx-auto"></p>
+              </div>
+
+              <div class="text-xs font-medium text-emerald-700/80 dark:text-emerald-300/80">
+                Tap card to flip back ↺
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Flashcard Controls -->
+      <div class="flex flex-wrap items-center justify-between gap-2.5">
+        <button
+          id="fc-prev-btn"
+          type="button"
+          class="px-4 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-semibold transition-colors cursor-pointer"
+        >
+          ← Previous
+        </button>
+
+        <div class="flex items-center gap-2">
+          <button
+            id="fc-listen-normal-btn"
+            type="button"
+            class="px-4 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition-colors cursor-pointer inline-flex items-center gap-1.5"
+          >
+            <span>🔊</span><span>Listen</span>
+          </button>
+          <button
+            id="fc-listen-slow-btn"
+            type="button"
+            class="px-3.5 py-3 rounded-2xl bg-teal-100 dark:bg-teal-900/60 hover:bg-teal-200 dark:hover:bg-teal-800 text-teal-900 dark:text-teal-200 text-sm font-semibold transition-colors cursor-pointer inline-flex items-center gap-1"
+            title="Play slowly"
+          >
+            <span>🐢</span><span>Slow</span>
+          </button>
+        </div>
+
+        <button
+          id="fc-next-btn"
+          type="button"
+          class="px-4 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm font-semibold transition-colors cursor-pointer"
+        >
+          Next →
+        </button>
+      </div>
+    </section>
+
+    <!-- QUIZ VIEW (Listening & Meaning) -->
+    <section id="quiz-view" class="hidden max-w-2xl mx-auto w-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-5 sm:p-7 shadow-sm">
+      <!-- Quiz Header -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100 dark:border-slate-800">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-full">
+            Interactive Quiz • <span class="arabic-text">اختبار تفاعلي</span>
+          </span>
+          <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-1.5">
+            Listening &amp; Meaning Challenge
+          </h3>
+        </div>
+
+        <div class="flex items-center gap-2 text-xs sm:text-sm font-bold">
+          <span class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-3 py-1.5 rounded-xl">
+            <span id="quiz-index">1</span> / <span id="quiz-total">8</span>
+          </span>
+          <span class="bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 px-3 py-1.5 rounded-xl">
+            Score: <span id="quiz-score">0</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- Active Quiz Body -->
+      <div id="quiz-active" class="py-5 space-y-5">
+        <div class="bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 text-center space-y-3">
+          <p id="quiz-prompt-type" class="text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+            What does this phrase mean?
+          </p>
+          <div id="quiz-arabic" class="arabic-text text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white"></div>
+          <div id="quiz-translit" class="text-sm font-semibold text-emerald-700 dark:text-emerald-400"></div>
+
+          <div class="flex items-center justify-center gap-2 pt-1">
+            <button
+              id="quiz-audio-normal"
+              type="button"
+              class="inline-flex items-center gap-1.5 text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white px-3.5 py-2 rounded-xl transition-colors cursor-pointer"
+            >
+              <span>🔊</span><span>Listen</span>
+            </button>
+            <button
+              id="quiz-audio-slow"
+              type="button"
+              class="inline-flex items-center gap-1.5 text-xs font-semibold bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-600 px-3.5 py-2 rounded-xl transition-colors cursor-pointer"
+            >
+              <span>🐢</span><span>Slow</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Options -->
+        <div id="quiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+
+        <!-- Feedback -->
+        <div id="quiz-feedback" class="hidden rounded-2xl p-4 text-sm font-medium border"></div>
+
+        <div class="flex justify-end pt-1">
+          <button
+            id="quiz-next-btn"
+            type="button"
+            disabled
+            class="bg-emerald-600 disabled:bg-slate-300 dark:disabled:bg-slate-700 disabled:cursor-not-allowed hover:bg-emerald-700 text-white font-semibold text-sm px-5 py-2.5 rounded-2xl transition-colors cursor-pointer"
+          >
+            Next Question →
+          </button>
+        </div>
+      </div>
+
+      <!-- Quiz Complete Screen -->
+      <div id="quiz-summary" class="hidden py-8 text-center space-y-4">
+        <div class="w-16 h-16 rounded-3xl bg-amber-100 dark:bg-amber-900/40 text-3xl flex items-center justify-center mx-auto">
+          🎉
+        </div>
+        <h4 class="text-2xl font-extrabold text-slate-900 dark:text-white">
+          Well Done! <span class="arabic-text text-emerald-600 dark:text-emerald-400">ممتازة!</span>
+        </h4>
+        <p id="quiz-summary-text" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-md mx-auto"></p>
+        <div class="inline-flex items-center gap-2 bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-800 text-amber-800 dark:text-amber-300 px-4 py-2 rounded-2xl text-sm font-bold">
+          <span>⭐</span>
+          <span id="quiz-xp-earned">+0 XP earned</span>
+        </div>
+        <div class="pt-3 flex flex-wrap justify-center gap-3">
+          <button
+            id="quiz-retry-btn"
+            type="button"
+            class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-5 py-3 rounded-2xl transition-colors cursor-pointer"
+          >
+            Try Again • <span class="arabic-text">أعيدي الاختبار</span>
+          </button>
+          <button
+            id="quiz-home-btn"
+            type="button"
+            class="bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-semibold text-sm px-5 py-3 rounded-2xl transition-colors cursor-pointer"
+          >
+            Back to Lessons
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 mt-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+      <p>Arabic Bridge — Everyday Arabic for Tamil &amp; English Speakers</p>
+      <p class="arabic-text text-sm text-emerald-600 dark:text-emerald-400 font-semibold">
+        بالتوفيق في تعلمك اللغة العربية!
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    /**
+     * Five organized everyday Arabic lessons for Tamil & English speakers.
+     */
+    const LESSONS = {
+      lesson1: {
+        id: 'lesson1',
+        titleEn: 'Lesson 1: Greetings & Introductions',
+        titleAr: 'التحيات والتعارف',
+        desc: 'Start conversations politely with essential Arabic greetings and introductions.',
+        items: [
+          { id: 'l1-1', arabic: 'مَرْحَبًا', speech: 'مرحبا', translit: 'Marhaban', english: 'Hello / Welcome', tamil: 'வணக்கம் / வரவேற்பு', note: 'Friendly everyday greeting used at any time.' },
+          { id: 'l1-2', arabic: 'كَيْفَ حَالُكَ؟ / حَالُكِ؟', speech: 'كيف حالك؟', translit: 'Kayfa haluka? (m.) / haluki? (f.)', english: 'How are you?', tamil: 'நீங்கள் எப்படி இருக்கிறீர்கள்?', note: 'Use -ka for men and -ki for women.' },
+          { id: 'l1-3', arabic: 'اِسْمِي...', speech: 'اسمي', translit: 'Ismi...', english: 'My name is...', tamil: 'என் பெயர்...', note: 'Say "Ismi" followed by your name.' },
+          { id: 'l1-4', arabic: 'شُكْرًا', speech: 'شكرا', translit: 'Shukran', english: 'Thank you', tamil: 'நன்றி', note: 'The most common way to express thanks.' },
+          { id: 'l1-5', arabic: 'عَفْوًا', speech: 'عفوا', translit: '\'Afwan', english: 'You\'re welcome / Excuse me', tamil: 'பரவாயில்லை / மன்னிக்கவும்', note: 'Used to reply to "Shukran" or to politely get attention.' },
+          { id: 'l1-6', arabic: 'مَعَ السَّلَامَةِ', speech: 'مع السلامة', translit: 'Ma\'a as-salamah', english: 'Goodbye', tamil: 'போய் வருகிறேன் / விடைபெறுகிறேன்', note: 'Literally means "with peace".' }
+        ]
+      },
+      lesson2: {
+        id: 'lesson2',
+        titleEn: 'Lesson 2: Short Everyday Sentences',
+        titleAr: 'جمل يومية قصيرة',
+        desc: 'Practical short sentences for expressing needs and asking simple questions.',
+        items: [
+          { id: 'l2-1', arabic: 'أُرِيدُ مَاءً', speech: 'أريد ماء', translit: 'Uridu ma\'an', english: 'I want water', tamil: 'எனக்குத் தண்ணீர் வேண்டும்', note: 'Useful when asking for a drink of water.' },
+          { id: 'l2-2', arabic: 'أَنَا جَائِعٌ / جَائِعَةٌ', speech: 'أنا جائعة', translit: 'Ana ja\'i\' (m.) / ja\'i\'a (f.)', english: 'I am hungry', tamil: 'எனக்குப் பசிக்கிறது', note: 'Feminine form ends with an "-a" sound.' },
+          { id: 'l2-3', arabic: 'لَا أَفْهَمُ', speech: 'لا أفهم', translit: 'La afham', english: 'I don\'t understand', tamil: 'எனக்குப் புரியவில்லை', note: 'Very helpful when practicing a new language.' },
+          { id: 'l2-4', arabic: 'كَمْ هَذَا؟', speech: 'كم هذا؟', translit: 'Kam hadha?', english: 'How much is this?', tamil: 'இது எவ்வளவு?', note: 'Common question while shopping.' },
+          { id: 'l2-5', arabic: 'مِنْ فَضْلِكَ / فَضْلِكِ', speech: 'من فضلك', translit: 'Min fadlika (m.) / fadliki (f.)', english: 'Please', tamil: 'தயவுசெய்து', note: 'Makes any request polite and respectful.' }
+        ]
+      },
+      lesson3: {
+        id: 'lesson3',
+        titleEn: 'Lesson 3: Numbers 1 to 10',
+        titleAr: 'الأرقام من ١ إلى ١٠',
+        desc: 'Master the Arabic numbers from 1 to 10 with both numeral styles.',
+        items: [
+          { id: 'l3-1', digit: '1', arNum: '١', arabic: 'وَاحِدٌ', speech: 'واحد', translit: 'Wahid', english: 'One (1)', tamil: 'ஒன்று (1)', note: 'Number 1' },
+          { id: 'l3-2', digit: '2', arNum: '٢', arabic: 'اِثْنَانِ', speech: 'اثنان', translit: 'Ithnan', english: 'Two (2)', tamil: 'இரண்டு (2)', note: 'Number 2' },
+          { id: 'l3-3', digit: '3', arNum: '٣', arabic: 'ثَلَاثَةٌ', speech: 'ثلاثة', translit: 'Thalatha', english: 'Three (3)', tamil: 'மூன்று (3)', note: 'Soft "th" sound as in "think".' },
+          { id: 'l3-4', digit: '4', arNum: '٤', arabic: 'أَرْبَعَةٌ', speech: 'أربعة', translit: 'Arba\'a', english: 'Four (4)', tamil: 'நான்கு (4)', note: 'Number 4' },
+          { id: 'l3-5', digit: '5', arNum: '٥', arabic: 'خَمْسَةٌ', speech: 'خمسة', translit: 'Khamsa', english: 'Five (5)', tamil: 'ஐந்து (5)', note: 'Gentle "kh" sound from the back of the throat.' },
+          { id: 'l3-6', digit: '6', arNum: '٦', arabic: 'سِتَّةٌ', speech: 'ستة', translit: 'Sitta', english: 'Six (6)', tamil: 'ஆறு (6)', note: 'Number 6' },
+          { id: 'l3-7', digit: '7', arNum: '٧', arabic: 'سَبْعَةٌ', speech: 'سبعة', translit: 'Sab\'a', english: 'Seven (7)', tamil: 'ஏழு (7)', note: 'Number 7' },
+          { id: 'l3-8', digit: '8', arNum: '٨', arabic: 'ثَمَانِيَةٌ', speech: 'ثمانية', translit: 'Thamaniya', english: 'Eight (8)', tamil: 'எட்டு (8)', note: 'Starts with soft "th".' },
+          { id: 'l3-9', digit: '9', arNum: '٩', arabic: 'تِسْعَةٌ', speech: 'تسعة', translit: 'Tis\'a', english: 'Nine (9)', tamil: 'ஒன்பது (9)', note: 'Number 9' },
+          { id: 'l3-10', digit: '10', arNum: '١٠', arabic: 'عَشَرَةٌ', speech: 'عشرة', translit: '\'Ashara', english: 'Ten (10)', tamil: 'பத்து (10)', note: 'Number 10' }
+        ]
+      },
+      lesson4: {
+        id: 'lesson4',
+        titleEn: 'Lesson 4: Questions & Directions',
+        titleAr: 'الأسئلة والاتجاهات',
+        desc: 'Ask where places are and understand basic direction words.',
+        items: [
+          { id: 'l4-1', arabic: 'أَيْنَ الْمَحَطَّةُ؟', speech: 'أين المحطة؟', translit: 'Ayna al-mahatta?', english: 'Where is the station?', tamil: 'நிலையம் எங்கே இருக்கிறது?', note: 'For bus, metro, or train stations.' },
+          { id: 'l4-2', arabic: 'أَيْنَ الْمَحَلُّ؟', speech: 'أين المحل؟', translit: 'Ayna al-mahall?', english: 'Where is the shop?', tamil: 'கடை எங்கே இருக்கிறது?', note: 'Useful when looking for a store.' },
+          { id: 'l4-3', arabic: 'هُنَا', speech: 'هنا', translit: 'Huna', english: 'Here', tamil: 'இங்கே', note: 'Refers to a nearby location.' },
+          { id: 'l4-4', arabic: 'هُنَاكَ', speech: 'هناك', translit: 'Hunaka', english: 'There', tamil: 'அங்கே', note: 'Refers to a location further away.' },
+          { id: 'l4-5', arabic: 'يَمِينٌ', speech: 'يمين', translit: 'Yamin', english: 'Right', tamil: 'வலது', note: 'Direction: right side.' },
+          { id: 'l4-6', arabic: 'يَسَارٌ', speech: 'يسار', translit: 'Yasar', english: 'Left', tamil: 'இடது', note: 'Direction: left side.' }
+        ]
+      },
+      lesson5: {
+        id: 'lesson5',
+        titleEn: 'Lesson 5: Common Daily Expressions & Polite Phrases',
+        titleAr: 'تعبيرات يومية وعبارات مهذبة',
+        desc: 'Warm everyday greetings, encouragement, and polite responses.',
+        items: [
+          { id: 'l5-1', arabic: 'صَبَاحُ الْخَيْرِ', speech: 'صباح الخير', translit: 'Sabah al-khayr', english: 'Good morning', tamil: 'காலை வணக்கம்', note: 'Traditional morning greeting.' },
+          { id: 'l5-2', arabic: 'مَسَاءُ الْخَيْرِ', speech: 'مساء الخير', translit: 'Masa\' al-khayr', english: 'Good evening', tamil: 'மாலை வணக்கம்', note: 'Used from late afternoon through evening.' },
+          { id: 'l5-3', arabic: 'تُصْبِحُ عَلَى خَيْرٍ', speech: 'تصبح على خير', translit: 'Tusbih \'ala khayr', english: 'Good night', tamil: 'இரவு வணக்கம்', note: 'Wishing someone a peaceful night.' },
+          { id: 'l5-4', arabic: 'مُمْتَازٌ', speech: 'ممتاز', translit: 'Mumtaz', english: 'Excellent / Great', tamil: 'அருமை / மிக நன்று', note: 'Great word to praise progress.' },
+          { id: 'l5-5', arabic: 'لَا مُشْكِلَةَ', speech: 'لا مشكلة', translit: 'La mushkilah', english: 'No problem', tamil: 'பிரச்சினை இல்லை', note: 'Calm and reassuring reply.' },
+          { id: 'l5-6', arabic: 'آسِفٌ / آسِفَةٌ', speech: 'آسف', translit: 'Asif (m.) / Asifah (f.)', english: 'Sorry', tamil: 'மன்னிக்கவும்', note: 'Use "Asif" (m.) or "Asifah" (f.) to apologize.' }
+        ]
+      }
+    };
+
+    const ALL_ITEMS = Object.values(LESSONS).flatMap((lesson) =>
+      lesson.items.map((item) => ({ ...item, lessonId: lesson.id, lessonTitle: lesson.titleEn }))
+    );
+
+    const STORAGE_KEY = 'arabic_bridge_progress_v1';
+
+    // App State
+    const state = {
+      view: 'lesson1',
+      theme: 'light',
+      xp: 0,
+      practicedIds: new Set(),
+      showTranslit: true,
+      showTamil: true,
+      speakingKey: null,
+      flashcards: {
+        filter: 'all',
+        list: [...ALL_ITEMS],
+        index: 0,
+        flipped: false
+      },
+      quiz: {
+        questions: [],
+        index: 0,
+        score: 0,
+        answered: false
+      }
+    };
+
+    // Load saved progress from localStorage
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        if (typeof data.xp === 'number') state.xp = data.xp;
+        if (Array.isArray(data.practicedIds)) state.practicedIds = new Set(data.practicedIds);
+        if (data.theme === 'dark' || data.theme === 'light') state.theme = data.theme;
+      } catch (_) {
+        // Ignore storage errors gracefully
+      }
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(
+          STORAGE_KEY,
+          JSON.stringify({
+            xp: state.xp,
+            practicedIds: Array.from(state.practicedIds),
+            theme: state.theme
+          })
+        );
+      } catch (_) {
+        // Ignore storage errors gracefully
+      }
+    }
+
+    // Apply light/dark theme
+    function applyTheme() {
+      const root = document.documentElement;
+      const icon = document.getElementById('theme-icon');
+      if (state.theme === 'dark') {
+        root.classList.add('dark');
+        icon.textContent = '☀️';
+      } else {
+        root.classList.remove('dark');
+        icon.textContent = '🌙';
+      }
+    }
+
+    // Toast notification helper
+    let toastTimer = null;
+    function showToast(message, icon = '✓') {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-text').textContent = message;
+      document.getElementById('toast-icon').textContent = icon;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none');
+        toast.classList.remove('opacity-100');
+      }, 2200);
+    }
+
+    // Copy phrase text to clipboard using document.execCommand fallback for iframe compatibility
+    function copyPhrase(item) {
+      const text = `${item.arabic} (${item.translit})\n${item.english} | ${item.tamil}`;
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied phrase!', '📋');
+      } catch (_) {
+        showToast('Could not copy phrase', '⚠️');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Speak Arabic using Web Speech API (ar-SA)
+    function speakArabic(text, rate = 0.95, key = null) {
+      try {
+        if (!('speechSynthesis' in window)) {
+          showToast('Audio not supported in this browser', '🔇');
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'ar-SA';
+        utterance.rate = rate;
+
+        const voices = window.speechSynthesis.getVoices();
+        const arabicVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('ar'));
+        if (arabicVoice) utterance.voice = arabicVoice;
+
+        state.speakingKey = key;
+        if (state.view.startsWith('lesson')) renderLesson();
+
+        utterance.onend = () => {
+          state.speakingKey = null;
+          if (state.view.startsWith('lesson')) renderLesson();
+        };
+        utterance.onerror = () => {
+          state.speakingKey = null;
+          if (state.view.startsWith('lesson')) renderLesson();
+        };
+
+        window.speechSynthesis.speak(utterance);
+      } catch (_) {
+        state.speakingKey = null;
+      }
+    }
+
+    // Update Header XP & Overall Progress
+    function updateStatsUI() {
+      const total = ALL_ITEMS.length;
+      const done = state.practicedIds.size;
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+      document.getElementById('header-xp').textContent = String(state.xp);
+      document.getElementById('progress-label').textContent = `${done} / ${total} phrases`;
+      document.getElementById('progress-bar').style.width = `${pct}%`;
+
+      let completedLessons = 0;
+      Object.values(LESSONS).forEach((lesson) => {
+        if (lesson.items.every((item) => state.practicedIds.has(item.id))) {
+          completedLessons += 1;
+        }
+      });
+      document.getElementById('completed-lessons-count').textContent = `${completedLessons}/5`;
+    }
+
+    // Toggle practiced state (+10 XP when newly marked)
+    function togglePracticed(itemId) {
+      if (state.practicedIds.has(itemId)) {
+        state.practicedIds.delete(itemId);
+      } else {
+        state.practicedIds.add(itemId);
+        state.xp += 10;
+        showToast('+10 XP! Marked as practiced', '⭐');
+      }
+      saveProgress();
+      updateStatsUI();
+      renderLesson();
+    }
+
+    // Navigation switching
+    function setView(viewName) {
+      state.view = viewName;
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        state.speakingKey = null;
+      }
+
+      document.querySelectorAll('.nav-pill').forEach((btn) => {
+        const active = btn.dataset.view === viewName;
+        btn.className =
+          'nav-pill px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-semibold whitespace-nowrap border transition-all cursor-pointer ' +
+          (active
+            ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+            : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800');
+      });
+
+      const lessonView = document.getElementById('lesson-view');
+      const flashcardsView = document.getElementById('flashcards-view');
+      const quizView = document.getElementById('quiz-view');
+
+      lessonView.classList.add('hidden');
+      flashcardsView.classList.add('hidden');
+      quizView.classList.add('hidden');
+
+      if (viewName === 'flashcards') {
+        flashcardsView.classList.remove('hidden');
+        renderFlashcard();
+      } else if (viewName === 'quiz') {
+        quizView.classList.remove('hidden');
+        startQuiz();
+      } else {
+        lessonView.classList.remove('hidden');
+        renderLesson();
+      }
+    }
+
+    // Render active lesson cards
+    function renderLesson() {
+      const lesson = LESSONS[state.view];
+      if (!lesson) return;
+
+      document.getElementById('lesson-title-en').textContent = lesson.titleEn;
+      document.getElementById('lesson-title-ar').textContent = lesson.titleAr;
+      document.getElementById('lesson-desc').textContent = lesson.desc;
+
+      const isLessonComplete = lesson.items.every((item) => state.practicedIds.has(item.id));
+      document.getElementById('lesson-complete-badge').classList.toggle('hidden', !isLessonComplete);
+
+      const grid = document.getElementById('cards-grid');
+      grid.innerHTML = '';
+
+      lesson.items.forEach((item) => {
+        const practiced = state.practicedIds.has(item.id);
+        const speakingNormal = state.speakingKey === `${item.id}-normal`;
+        const speakingSlow = state.speakingKey === `${item.id}-slow`;
+
+        const card = document.createElement('article');
+        card.className =
+          'bg-white dark:bg-slate-900 rounded-3xl p-5 border transition-all flex flex-col justify-between gap-4 shadow-sm ' +
+          (practiced
+            ? 'border-emerald-400 dark:border-emerald-700 ring-1 ring-emerald-200 dark:ring-emerald-900'
+            : 'border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700');
+
+        const badgeHtml = item.digit
+          ? `<div class="flex items-center gap-1.5">
+               <span class="px-2.5 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-bold">${item.digit}</span>
+               <span class="arabic-text px-2.5 py-0.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 text-xs font-bold border border-emerald-200 dark:border-emerald-800">${item.arNum}</span>
+             </div>`
+          : `<span class="text-[11px] font-bold uppercase tracking-wide text-slate-400 dark:text-slate-500">Phrase</span>`;
+
+        const translitHtml = state.showTranslit
+          ? `<p class="text-xs sm:text-sm font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-50/80 dark:bg-emerald-950/50 border border-emerald-100 dark:border-emerald-900/60 inline-block px-2.5 py-1 rounded-xl">${item.translit}</p>`
+          : '';
+
+        const tamilHtml = state.showTamil
+          ? `<div class="bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/50 rounded-2xl p-3 space-y-0.5">
+               <p class="tamil-text text-sm font-semibold text-slate-900 dark:text-amber-100">${item.tamil}</p>
+               <p class="text-xs text-slate-600 dark:text-slate-400">${item.note}</p>
+             </div>`
+          : `<p class="text-xs text-slate-500 dark:text-slate-400 italic">${item.note}</p>`;
+
+        card.innerHTML = `
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              ${badgeHtml}
+              <button
+                type="button"
+                data-copy-id="${item.id}"
+                title="Copy phrase"
+                class="copy-btn text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 bg-slate-100 dark:bg-slate-800 px-2.5 py-1 rounded-xl transition-colors cursor-pointer"
+              >
+                📋 Copy
+              </button>
+            </div>
+
+            <div class="space-y-2 pt-1">
+              <div class="arabic-text text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white leading-relaxed">
+                ${item.arabic}
+              </div>
+              <div>${translitHtml}</div>
+            </div>
+
+            <div class="space-y-2">
+              <p class="text-base font-bold text-slate-800 dark:text-slate-100">${item.english}</p>
+              ${tamilHtml}
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+            <button
+              type="button"
+              data-speak-id="${item.id}"
+              data-rate="0.95"
+              class="audio-btn flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-2xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                speakingNormal ? 'bg-emerald-700 text-white speaking-pulse' : 'bg-emerald-600 hover:bg-emerald-700 text-white'
+              }"
+            >
+              <span>🔊</span><span>Listen</span>
+            </button>
+
+            <button
+              type="button"
+              data-speak-id="${item.id}"
+              data-rate="0.58"
+              title="Slow pronunciation"
+              class="audio-btn inline-flex items-center justify-center gap-1 py-2.5 px-3 rounded-2xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                speakingSlow
+                  ? 'bg-teal-600 text-white speaking-pulse'
+                  : 'bg-teal-50 dark:bg-teal-950/60 hover:bg-teal-100 dark:hover:bg-teal-900/70 text-teal-800 dark:text-teal-300 border border-teal-200 dark:border-teal-800'
+              }"
+            >
+              <span>🐢</span><span>Slow</span>
+            </button>
+
+            <button
+              type="button"
+              data-done-id="${item.id}"
+              class="done-btn py-2.5 px-3 rounded-2xl text-xs font-bold border transition-all cursor-pointer ${
+                practiced
+                  ? 'bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-200 border-emerald-300 dark:border-emerald-700'
+                  : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700'
+              }"
+            >
+              ${practiced ? 'Done ✓' : 'Mark Done'}
+            </button>
+          </div>
+        `;
+
+        grid.appendChild(card);
+      });
+
+      grid.querySelectorAll('.audio-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = ALL_ITEMS.find((x) => x.id === btn.dataset.speakId);
+          const rate = parseFloat(btn.dataset.rate);
+          if (item) speakArabic(item.speech, rate, `${item.id}-${rate < 0.7 ? 'slow' : 'normal'}`);
+        });
+      });
+
+      grid.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = ALL_ITEMS.find((x) => x.id === btn.dataset.copyId);
+          if (item) copyPhrase(item);
+        });
+      });
+
+      grid.querySelectorAll('.done-btn').forEach((btn) => {
+        btn.addEventListener('click', () => togglePracticed(btn.dataset.doneId));
+      });
+    }
+
+    // Flashcards logic
+    function renderFlashcard() {
+      const { list, index, flipped } = state.flashcards;
+      const item = list[index];
+      if (!item) return;
+
+      const cardEl = document.getElementById('flashcard-el');
+      cardEl.classList.toggle('flashcard-flipped', flipped);
+
+      document.getElementById('fc-lesson-tag').textContent = item.lessonTitle.split(':')[0];
+      document.getElementById('fc-counter').textContent = `${index + 1} / ${list.length}`;
+      document.getElementById('fc-arabic').textContent = item.arabic;
+      document.getElementById('fc-translit').textContent = item.translit;
+      document.getElementById('fc-back-arabic').textContent = item.arabic;
+      document.getElementById('fc-english').textContent = item.english;
+      document.getElementById('fc-tamil').textContent = item.tamil;
+      document.getElementById('fc-note').textContent = item.note;
+    }
+
+    // Quiz logic
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function startQuiz() {
+      const selected = shuffleArray(ALL_ITEMS).slice(0, 8);
+      const questions = selected.map((target, idx) => {
+        const distractors = shuffleArray(ALL_ITEMS.filter((x) => x.id !== target.id)).slice(0, 3);
+        const options = shuffleArray([target, ...distractors]);
+        const isListening = idx % 2 === 1; // alternate meaning & listening questions
+        return { target, options, isListening };
+      });
+
+      state.quiz = { questions, index: 0, score: 0, answered: false };
+      document.getElementById('quiz-active').classList.remove('hidden');
+      document.getElementById('quiz-summary').classList.add('hidden');
+      renderQuizQuestion();
+    }
+
+    function renderQuizQuestion() {
+      const { questions, index, score } = state.quiz;
+      const q = questions[index];
+      state.quiz.answered = false;
+
+      document.getElementById('quiz-index').textContent = String(index + 1);
+      document.getElementById('quiz-total').textContent = String(questions.length);
+      document.getElementById('quiz-score').textContent = String(score);
+
+      const promptEl = document.getElementById('quiz-prompt-type');
+      const arEl = document.getElementById('quiz-arabic');
+      const trEl = document.getElementById('quiz-translit');
+
+      if (q.isListening) {
+        promptEl.textContent = '🎧 Listening Challenge: Tap Listen and pick the meaning!';
+        arEl.textContent = '• • •';
+        trEl.textContent = '(Tap Listen or Slow to hear the Arabic phrase)';
+      } else {
+        promptEl.textContent = 'What does this Arabic phrase mean?';
+        arEl.textContent = q.target.arabic;
+        trEl.textContent = q.target.translit;
+      }
+
+      const fb = document.getElementById('quiz-feedback');
+      fb.classList.add('hidden');
+
+      const nextBtn = document.getElementById('quiz-next-btn');
+      nextBtn.disabled = true;
+      nextBtn.textContent = index === questions.length - 1 ? 'Finish & See Score ✨' : 'Next Question →';
+
+      const optionsBox = document.getElementById('quiz-options');
+      optionsBox.innerHTML = '';
+
+      q.options.forEach((opt) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className =
+          'q-opt text-left p-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 hover:border-emerald-400 hover:bg-emerald-50/50 dark:hover:bg-emerald-950/30 transition-all cursor-pointer space-y-1';
+        btn.innerHTML = `
+          <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">${opt.english}</div>
+          <div class="tamil-text text-xs text-slate-500 dark:text-slate-400">${opt.tamil}</div>
+        `;
+        btn.addEventListener('click', () => handleQuizChoice(opt.id, btn));
+        optionsBox.appendChild(btn);
+      });
+    }
+
+    function handleQuizChoice(choiceId, btnEl) {
+      if (state.quiz.answered) return;
+      state.quiz.answered = true;
+
+      const q = state.quiz.questions[state.quiz.index];
+      const correct = choiceId === q.target.id;
+
+      // Reveal Arabic text after answering listening questions
+      document.getElementById('quiz-arabic').textContent = q.target.arabic;
+      document.getElementById('quiz-translit').textContent = q.target.translit;
+
+      const fb = document.getElementById('quiz-feedback');
+      if (correct) {
+        state.quiz.score += 1;
+        state.xp += 15;
+        state.practicedIds.add(q.target.id);
+        saveProgress();
+        updateStatsUI();
+
+        document.getElementById('quiz-score').textContent = String(state.quiz.score);
+        btnEl.className = 'q-opt text-left p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 space-y-1';
+        fb.className = 'rounded-2xl p-4 text-sm font-medium border bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200 border-emerald-200 dark:border-emerald-800';
+        fb.innerHTML = `🌟 <strong>ممتازة! (Correct)</strong> +15 XP — <strong>${q.target.english}</strong> <span class="tamil-text">(${q.target.tamil})</span>.`;
+      } else {
+        btnEl.className = 'q-opt text-left p-4 rounded-2xl border-2 border-rose-400 bg-rose-50 dark:bg-rose-950/40 space-y-1';
+        fb.className = 'rounded-2xl p-4 text-sm font-medium border bg-amber-50 dark:bg-amber-950/40 text-amber-950 dark:text-amber-200 border-amber-200 dark:border-amber-800';
+        fb.innerHTML = `💪 <strong>Good try!</strong> <strong>${q.target.arabic}</strong> means <strong>${q.target.english}</strong> <span class="tamil-text">(${q.target.tamil})</span>.`;
+      }
+
+      document.querySelectorAll('.q-opt').forEach((b) => (b.disabled = true));
+      fb.classList.remove('hidden');
+      document.getElementById('quiz-next-btn').disabled = false;
+    }
+
+    function finishQuiz() {
+      document.getElementById('quiz-active').classList.add('hidden');
+      document.getElementById('quiz-summary').classList.remove('hidden');
+      const { score, questions } = state.quiz;
+      const earned = score * 15;
+      document.getElementById('quiz-summary-text').textContent = `You answered ${score} out of ${questions.length} correctly.`;
+      document.getElementById('quiz-xp-earned').textContent = `+${earned} XP earned`;
+      launchConfetti();
+    }
+
+    // Lightweight Confetti Celebration
+    function launchConfetti() {
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      const colors = ['#10b981', '#14b8a6', '#f59e0b', '#3b82f6', '#ec4899', '#8b5cf6'];
+      const pieces = Array.from({ length: 110 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * -canvas.height * 0.6,
+        w: Math.random() * 8 + 4,
+        h: Math.random() * 6 + 4,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        vy: Math.random() * 3.5 + 2.5,
+        vx: (Math.random() - 0.5) * 2.5,
+        rot: Math.random() * 360,
+        vRot: (Math.random() - 0.5) * 10
+      }));
+
+      let frames = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += p.vRot;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        });
+        frames += 1;
+        if (frames < 150) {
+          requestAnimationFrame(draw);
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+      requestAnimationFrame(draw);
+    }
+
+    // Event Bindings
+    document.getElementById('theme-toggle-btn').addEventListener('click', () => {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      saveProgress();
+    });
+
+    document.querySelectorAll('.nav-pill').forEach((btn) => {
+      btn.addEventListener('click', () => setView(btn.dataset.view));
+    });
+
+    document.getElementById('toggle-translit').addEventListener('change', (e) => {
+      state.showTranslit = e.target.checked;
+      renderLesson();
+    });
+
+    document.getElementById('toggle-tamil').addEventListener('change', (e) => {
+      state.showTamil = e.target.checked;
+      renderLesson();
+    });
+
+    document.getElementById('reset-progress-btn').addEventListener('click', () => {
+      state.xp = 0;
+      state.practicedIds.clear();
+      saveProgress();
+      updateStatsUI();
+      if (state.view.startsWith('lesson')) renderLesson();
+      showToast('Progress reset', '↺');
+    });
+
+    // Flashcard events
+    const flashcardEl = document.getElementById('flashcard-el');
+    flashcardEl.addEventListener('click', () => {
+      state.flashcards.flipped = !state.flashcards.flipped;
+      flashcardEl.classList.toggle('flashcard-flipped', state.flashcards.flipped);
+    });
+    flashcardEl.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        state.flashcards.flipped = !state.flashcards.flipped;
+        flashcardEl.classList.toggle('flashcard-flipped', state.flashcards.flipped);
+      }
+    });
+
+    document.getElementById('flashcard-filter').addEventListener('change', (e) => {
+      const val = e.target.value;
+      state.flashcards.filter = val;
+      state.flashcards.list = val === 'all' ? [...ALL_ITEMS] : [...LESSONS[val].items].map((x) => ({ ...x, lessonTitle: LESSONS[val].titleEn }));
+      state.flashcards.index = 0;
+      state.flashcards.flipped = false;
+      renderFlashcard();
+    });
+
+    document.getElementById('fc-prev-btn').addEventListener('click', () => {
+      const len = state.flashcards.list.length;
+      state.flashcards.index = (state.flashcards.index - 1 + len) % len;
+      state.flashcards.flipped = false;
+      renderFlashcard();
+    });
+
+    document.getElementById('fc-next-btn').addEventListener('click', () => {
+      const len = state.flashcards.list.length;
+      state.flashcards.index = (state.flashcards.index + 1) % len;
+      state.flashcards.flipped = false;
+      renderFlashcard();
+    });
+
+    document.getElementById('fc-listen-normal-btn').addEventListener('click', () => {
+      const item = state.flashcards.list[state.flashcards.index];
+      if (item) speakArabic(item.speech, 0.95);
+    });
+
+    document.getElementById('fc-listen-slow-btn').addEventListener('click', () => {
+      const item = state.flashcards.list[state.flashcards.index];
+      if (item) speakArabic(item.speech, 0.58);
+    });
+
+    // Quiz events
+    document.getElementById('quiz-audio-normal').addEventListener('click', () => {
+      const q = state.quiz.questions[state.quiz.index];
+      if (q) speakArabic(q.target.speech, 0.95);
+    });
+
+    document.getElementById('quiz-audio-slow').addEventListener('click', () => {
+      const q = state.quiz.questions[state.quiz.index];
+      if (q) speakArabic(q.target.speech, 0.58);
+    });
+
+    document.getElementById('quiz-next-btn').addEventListener('click', () => {
+      if (state.quiz.index + 1 < state.quiz.questions.length) {
+        state.quiz.index += 1;
+        renderQuizQuestion();
+      } else {
+        finishQuiz();
+      }
+    });
+
+    document.getElementById('quiz-retry-btn').addEventListener('click', startQuiz);
+    document.getElementById('quiz-home-btn').addEventListener('click', () => setView('lesson1'));
+
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+
+    // Boot
+    loadProgress();
+    applyTheme();
+    updateStatsUI();
+    setView('lesson1');
+  </script>
+<script>
+// Arabic Bridge: memory add-ons. Load AFTER the main script.
+(() => {
+  const PRON = {"l1-1": "மர்ஹபன்", "l1-2": "கைஃப ஹாலுகி?", "l1-3": "இஸ்மீ...", "l1-4": "ஷுக்ரன்", "l1-5": "அஃப்வன்", "l1-6": "மஅஸ் ஸலாமா", "l2-1": "உரீது மாஅன்", "l2-2": "அனா ஜாஇஆ", "l2-3": "லா அஃப்ஹம்", "l2-4": "கம் ஹாதா?", "l2-5": "மின் ஃபள்லிகி", "l3-1": "வாஹித்", "l3-2": "இத்னான்", "l3-3": "தலாதா", "l3-4": "அர்பஆ", "l3-5": "கம்ஸா", "l3-6": "ஸித்தா", "l3-7": "ஸப்ஆ", "l3-8": "தமானியா", "l3-9": "திஸ்ஆ", "l3-10": "அஷரா", "l4-1": "ஐன அல்-மஹத்தா?", "l4-2": "ஐன அல்-மஹல்?", "l4-3": "ஹுனா", "l4-4": "ஹுனாக", "l4-5": "யமீன்", "l4-6": "யஸார்", "l5-1": "ஸபாஹுல் கைர்", "l5-2": "மஸாஉல் கைர்", "l5-3": "துஸ்பிஹீன அலா கைர்", "l5-4": "மும்தாஸா", "l5-5": "லா முஷ்கிலா", "l5-6": "ஆஸிஃபா"};
+  const KEY = 'arabic_bridge_memory_v1';
+  const INTERVALS = [0, 1, 3, 7, 14];
+  const fresh = () => ({ box: {}, due: {}, awarded: [], streak: 0, last: 0 });
+  let mem = fresh();
+  try { Object.assign(mem, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (_) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(mem)); } catch (_) {} };
+  const $ = (id) => document.getElementById(id);
+  const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
+  const dueItems = () => ALL_ITEMS.filter((x) => x.id in mem.due && mem.due[x.id] <= today());
+  let reverse = false, playToken = 0;
+
+  // The learner is a woman: speak the feminine "sorry"
+  [LESSONS.lesson5.items, ALL_ITEMS].forEach((list) => { list.find((x) => x.id === 'l5-6').speech = 'آسفة'; });
+
+  function touchStreak() {
+    if (mem.last === today()) return;
+    mem.streak = mem.last === today() - 1 ? mem.streak + 1 : 1;
+    mem.last = today();
+  }
+  function review(id, ok) {
+    mem.box[id] = ok ? Math.min((mem.box[id] || 0) + 1, 4) : 0;
+    mem.due[id] = today() + INTERVALS[mem.box[id]];
+    touchStreak(); save(); updateStatsUI();
+  }
+
+  // Streak and review counter
+  const streakLine = document.createElement('div');
+  streakLine.className = 'text-xs font-semibold text-amber-200';
+  $('progress-bar').parentElement.after(streakLine);
+  const baseStats = updateStatsUI;
+  updateStatsUI = () => {
+    baseStats();
+    const streak = mem.last >= today() - 1 ? mem.streak : 0;
+    streakLine.textContent = `🔥 ${streak} day streak • 🧠 ${dueItems().length} to review today`;
+  };
+
+  // +10 XP only once per phrase
+  const baseToggle = togglePracticed;
+  togglePracticed = (id) => {
+    const adding = !state.practicedIds.has(id);
+    if (adding && mem.awarded.includes(id)) state.xp -= 10;
+    else if (adding) mem.awarded.push(id);
+    if (adding) touchStreak();
+    save(); baseToggle(id);
+  };
+
+  // Tamil-script pronunciation on lesson cards
+  const baseLesson = renderLesson;
+  renderLesson = () => {
+    baseLesson();
+    const lesson = LESSONS[state.view];
+    if (!lesson || !state.showTamil) return;
+    [...$('cards-grid').children].forEach((card, i) => {
+      const p = document.createElement('p');
+      p.className = 'tamil-text text-sm font-semibold text-teal-700 dark:text-teal-300';
+      p.textContent = '🗣️ ' + PRON[lesson.items[i].id];
+      card.querySelector('.arabic-text.leading-relaxed').after(p);
+    });
+  };
+
+  // New buttons, in the same style as the existing controls
+  const soft = 'px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 cursor-pointer';
+  function button(label, className, onClick) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = label; b.className = className;
+    b.addEventListener('click', () => onClick(b));
+    return b;
+  }
+
+  // Play the whole lesson, with a pause to repeat aloud
+  $('toggle-translit').closest('label').before(button('▶ Play lesson', soft, () => {
+    if (!('speechSynthesis' in window)) return showToast('Audio not supported', '🔇');
+    const token = ++playToken, items = LESSONS[state.view].items;
+    speechSynthesis.cancel();
+    const step = (i) => {
+      if (token !== playToken || !items[i]) return;
+      const u = new SpeechSynthesisUtterance(items[i].speech);
+      u.lang = 'ar-SA'; u.rate = 0.7;
+      u.onend = () => setTimeout(() => step(i + 1), 1500);
+      showToast(`${items[i].arabic} = ${items[i].english}`, '🔊');
+      speechSynthesis.speak(u);
+    };
+    step(0);
+  }));
+  const baseView = setView;
+  setView = (v) => { playToken++; baseView(v); };
+  $('cards-grid').addEventListener('click', (e) => { if (e.target.closest('.audio-btn')) playToken++; }, true);
+
+  // Flashcards: review filter, shuffle, meaning-first, self-rating
+  const filter = $('flashcard-filter');
+  filter.add(new Option('🧠 Review today • مراجعة', 'due'), 1);
+  filter.addEventListener('change', (e) => {
+    if (filter.value !== 'due') return;
+    e.stopImmediatePropagation();
+    const due = dueItems();
+    if (!due.length) showToast('Nothing to review today. Showing all cards', '🎉');
+    Object.assign(state.flashcards, { list: due.length ? due : [...ALL_ITEMS], index: 0, flipped: false });
+    renderFlashcard();
+  }, true);
+
+  const baseCard = renderFlashcard;
+  renderFlashcard = () => {
+    baseCard();
+    const item = state.flashcards.list[state.flashcards.index];
+    if (!item) return;
+    $('fc-lesson-tag').textContent = 'Lesson ' + item.id[1];
+    $('fc-arabic').classList.toggle('arabic-text', !reverse);
+    $('fc-note').textContent = `${item.note} 🗣️ ${PRON[item.id]}`;
+    if (reverse) {
+      $('fc-arabic').textContent = item.english;
+      $('fc-translit').textContent = item.tamil;
+      $('fc-english').textContent = item.arabic;
+      $('fc-tamil').textContent = `${item.translit} • ${PRON[item.id]}`;
+      $('fc-back-arabic').textContent = '';
+    }
+  };
+
+  const tools = document.createElement('div');
+  tools.className = 'flex flex-wrap gap-2';
+  tools.append(
+    button('🔀 Shuffle', soft, () => {
+      Object.assign(state.flashcards, { list: shuffleArray(state.flashcards.list), index: 0, flipped: false });
+      renderFlashcard();
+    }),
+    button('🔁 Meaning first', soft, (b) => {
+      reverse = !reverse;
+      b.textContent = reverse ? '🔁 Arabic first' : '🔁 Meaning first';
+      state.flashcards.flipped = false;
+      renderFlashcard();
+    })
+  );
+  const stage = $('flashcard-el').parentElement;
+  stage.before(tools);
+
+  function rate(ok) {
+    const f = state.flashcards;
+    review(f.list[f.index].id, ok);
+    showToast(ok ? 'Great! We will ask again later' : 'Saved for review today', ok ? '✓' : '🔁');
+    f.index = (f.index + 1) % f.list.length;
+    f.flipped = false;
+    renderFlashcard();
+  }
+  const rating = document.createElement('div');
+  rating.className = 'grid grid-cols-2 gap-3';
+  rating.append(
+    button('Still learning • இன்னும் பயிற்சி', 'tamil-text py-3 rounded-2xl text-sm font-bold border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 cursor-pointer', () => rate(false)),
+    button('I knew it • தெரியும்', 'tamil-text py-3 rounded-2xl text-sm font-bold bg-emerald-600 hover:bg-emerald-700 text-white cursor-pointer', () => rate(true))
+  );
+  stage.after(rating);
+
+  // Quiz: due words first, then new words; mistakes come back
+  const baseStart = startQuiz;
+  startQuiz = () => {
+    baseStart();
+    const unseen = ALL_ITEMS.filter((x) => !(x.id in mem.due));
+    const picked = [...new Set([...shuffleArray(dueItems()), ...shuffleArray(unseen), ...shuffleArray(ALL_ITEMS)])].slice(0, 8);
+    state.quiz.questions = shuffleArray(picked).map((target, i) => ({
+      target,
+      options: shuffleArray([target, ...shuffleArray(ALL_ITEMS.filter((x) => x.id !== target.id)).slice(0, 3)]),
+      isListening: i % 2 === 1
+    }));
+    renderQuizQuestion();
+  };
+  $('quiz-retry-btn').addEventListener('click', () => startQuiz());
+  const baseChoice = handleQuizChoice;
+  handleQuizChoice = (id, el) => {
+    if (state.quiz.answered) return;
+    const target = state.quiz.questions[state.quiz.index].target.id;
+    baseChoice(id, el);
+    review(target, id === target);
+  };
+
+  $('reset-progress-btn').addEventListener('click', () => { mem = fresh(); save(); updateStatsUI(); });
+
+  updateStatsUI();
+  renderLesson();
+})();
+
+</script>
+<script>
+(() => { const S = {"l1-1": "مَرْحَبًا", "l1-2": "كَيْفَ حَالُكَ؟ كَيْفَ حَالُكِ؟", "l1-3": "اِسْمِي", "l1-4": "شُكْرًا", "l1-5": "عَفْوًا", "l1-6": "مَعَ السَّلَامَة", "l2-1": "أُرِيدُ مَاءً", "l2-2": "أَنَا جَائِعْ. أَنَا جَائِعَة", "l2-3": "لَا أَفْهَمْ", "l2-4": "كَمْ هَذَا؟", "l2-5": "مِنْ فَضْلِكَ. مِنْ فَضْلِكِ", "l3-1": "وَاحِدْ", "l3-2": "اِثْنَانْ", "l3-3": "ثَلَاثَة", "l3-4": "أَرْبَعَة", "l3-5": "خَمْسَة", "l3-6": "سِتَّة", "l3-7": "سَبْعَة", "l3-8": "ثَمَانِيَة", "l3-9": "تِسْعَة", "l3-10": "عَشَرَة", "l4-1": "أَيْنَ الْمَحَطَّة؟", "l4-2": "أَيْنَ الْمَحَلّ؟", "l4-3": "هُنَا", "l4-4": "هُنَاكْ", "l4-5": "يَمِينْ", "l4-6": "يَسَارْ", "l5-1": "صَبَاحُ الْخَيْرْ", "l5-2": "مَسَاءُ الْخَيْرْ", "l5-3": "تُصْبِحُ عَلَى خَيْرْ", "l5-4": "مُمْتَازْ", "l5-5": "لَا مُشْكِلَة", "l5-6": "آسِفْ. آسِفَة"}; [...ALL_ITEMS, ...Object.values(LESSONS).flatMap((l) => l.items)].forEach((x) => { x.speech = S[x.id] || x.speech; }); })(); // speech-fix
+</script>
+<script>
+(() => { const W = {"l1-1": "مرحبا", "l1-2": "كيف حالك؟ / حالك؟", "l1-3": "اسمي...", "l1-4": "شكرا", "l1-5": "عفوا", "l1-6": "مع السلامة", "l2-1": "أريد ماء", "l2-2": "أنا جائع / جائعة", "l2-3": "لا أفهم", "l2-4": "كم هذا؟", "l2-5": "من فضلك", "l3-1": "واحد", "l3-2": "اثنان", "l3-3": "ثلاثة", "l3-4": "أربعة", "l3-5": "خمسة", "l3-6": "ستة", "l3-7": "سبعة", "l3-8": "ثمانية", "l3-9": "تسعة", "l3-10": "عشرة", "l4-1": "أين المحطة؟", "l4-2": "أين المحل؟", "l4-3": "هنا", "l4-4": "هناك", "l4-5": "يمين", "l4-6": "يسار", "l5-1": "صباح الخير", "l5-2": "مساء الخير", "l5-3": "تصبح على خير", "l5-4": "ممتاز", "l5-5": "لا مشكلة", "l5-6": "آسف / آسفة"}; [...ALL_ITEMS, ...Object.values(LESSONS).flatMap((l) => l.items)].forEach((x) => { x.arabic = W[x.id] || x.arabic; }); renderLesson(); })(); // words-fix
+</script>
+<script>
+// Feminine forms: the learners are girls
+(() => {
+  const F = {
+    'l1-2': ['كَيْفَ حَالُكِ؟', 'Kayfa haluki?', 'Said to a woman or girl.'],
+    'l2-2': ['أَنَا جَائِعَة', "Ana ja'i'a", 'The feminine form ends with an "-a" sound.'],
+    'l2-5': ['مِنْ فَضْلِكِ', 'Min fadliki', 'Said to a woman or girl.'],
+    'l5-3': ['تُصْبِحِينَ عَلَى خَيْر', "Tusbiheena 'ala khayr", 'Good night, said to a woman or girl.'],
+    'l5-4': ['مُمْتَازَة', 'Mumtaza', 'Praise for a woman or girl.'],
+    'l5-6': ['آسِفَة', 'Asifa', 'How a woman or girl says sorry.'],
+  };
+  [...ALL_ITEMS, ...Object.values(LESSONS).flatMap((l) => l.items)].forEach((x) => {
+    if (F[x.id]) { [x.arabic, x.translit, x.note] = F[x.id]; x.speech = x.arabic; }
+  });
+  // Show words without harakat; keep them in x.speech so the voice stays feminine
+  const H = /[\u064B-\u0652\u0670]/g;
+  [...ALL_ITEMS, ...Object.values(LESSONS).flatMap((l) => l.items)].forEach((x) => {
+    x.speech = x.speech || x.arabic;
+    x.arabic = x.arabic.replace(H, '');
+  });
+  renderLesson();
+})();
+</script>
+<section class="text-center px-4 py-6 space-y-3 border-t border-slate-200 dark:border-slate-800">
+  <h2 class="text-base font-bold">About the developer</h2>
+  <p class="text-sm">Designed by <strong>Mohamed</strong></p>
+  <button type="button" onclick="document.getElementById('why-dialog').showModal()" class="px-4 py-2.5 rounded-2xl text-sm font-semibold bg-emerald-700 text-white cursor-pointer">Why was this website created?</button>
+  <p class="text-sm font-extrabold tracking-widest text-emerald-700 dark:text-emerald-400">Made for AVE</p>
+  <p class="text-sm"><a href="https://mohammedpoet461-lab.github.io/MOAYMEN/" target="_blank" rel="noopener" class="underline font-semibold">Developer’s website</a></p>
+</section>
+<dialog id="why-dialog" class="m-auto max-w-md w-[90%] rounded-3xl p-6 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 backdrop:bg-black/60">
+  <div class="space-y-3 text-sm leading-relaxed" dir="ltr">
+    <h2 class="text-lg font-bold">Why this website was created</h2>
+    <p>This website was designed by Mohamed for his friend Vishwarnika, to make her happy and help her learn Arabic.</p>
+    <p>Dear AVE, every new word is a small step, and you don’t have to be perfect to begin. Take your time, listen, repeat, and enjoy the journey. I made this so that learning feels easier and friendlier for you. I’m proud of you for trying, and I hope it makes you smile.</p>
+    <p>This website is my gift to you for 2027. You are a very dear friend to me, and I care about you so much. I’m grateful for our friendship. I wish you a year full of happiness, good health and beautiful new things. Happy New Year!</p>
+    <p class="font-semibold">Your friend,<br>Mohamed</p>
+    <button type="button" onclick="this.closest('dialog').close()" class="px-4 py-2 rounded-xl font-semibold bg-slate-100 dark:bg-slate-800 cursor-pointer">Close</button>
+  </div>
+</dialog>
+</body>
+</html>
